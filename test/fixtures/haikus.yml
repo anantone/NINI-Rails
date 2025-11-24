@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  verse1: MyString
+  verse2: MyString
+  verse3: MyString
+
+two:
+  verse1: MyString
+  verse2: MyString
+  verse3: MyString

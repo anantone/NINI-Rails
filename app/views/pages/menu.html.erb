@@ -1,0 +1,31 @@
+<html>
+<head>
+<title>
+NINI - NIE
+</title>
+<!--basic responsive design-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!--reload page on browser back button (to make whitepaper joke more efficient!)-->
+<meta http-equiv="Cache-Control" content="no-cache">
+</head>
+<body style="margin:20px;padding:15px;">
+
+<h1 style="text-align: center; padding:3px;">NINI - A NATURAL INTELLIGENCE ENABLER</h1>
+<h2 style="text-align: center;"><em>An Experimental Project by Antoine Bargel</em></h2>
+<h3 style="padding:5px;">Welcome! This prototype enables you to leverage Natural Intelligence¹ for:</h3>
+<p><ul><li> gathering information about a topic of your choice.</li>
+<li> generating creative, structured, linguistic content.</li>
+<li>suggesting further enablement modalities.</li></ul></p>
+<p style="font-style: italic;">1) Natural Intelligence can best be described as a previous-generation form of A.I. To learn more, please read our technically white paper (available after you've tried a feature).</p>
+<h3>What would you like to do?</h3>
+<ol><li><a href="/search">Search for information</a></li>
+<li><a href="/genie1">Generate creative content</a></li>
+<li><a href="/suggestions"> Suggest a new feature</a></li>
+<% if @feat && !@white%>
+<li><a href="/whitepaper">Read our technically white paper</a></li>
+<%elsif @feat && @white%>
+<li><a href="/paperwhite">Read our <span style="font-style: italic; color: #f472b6;">technical </span> white paper</a></li>
+<%end%>
+</ol>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<p>OPTIONAL: Would you like to add your haiku to our open anthology, so that others may read it? If so, you may add your name below, and click the Submit button.</p>
+<p><em>Please note: only users who submit a haiku are given temporary access to read the anthology. Providing your name or pseudonym is not required. You agree to this use of your haiku, and release me from any liability regarding your copyright as the author of your haiku. This is just a friendly experiment :)</em></p>
+
+<%= form_with url: "/anthology", data: {turbo: false}, method: :post do |form| %>
+  <%= form.label :author, "Your name:" %>
+  <%= form.textarea :author, maxlength: 100, size: "20x1" %>
+  <%= form.submit "Submit" %>
+<% end %>

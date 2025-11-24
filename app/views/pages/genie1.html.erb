@@ -1,0 +1,15 @@
+<h1>Generative Natural Intelligence</h1>
+
+<h2>Step 1/3</h2>
+
+<p>Think of a specific place: it could be your favorite place in the world, or the place where you have been the happiest in your life, or another particular place that has a special meaning for you. Please enter below a very short description of this place, or just one part of it.</p>
+<p>Your description needs to have a length of five syllables, when spoken out loud. It is okay to use your fingers to count! Examples of five-syllable descriptions of a place are: 'By a mountain lake', 'Copacabana', 'My mother's garden'.</p>
+<p>Your turn!</p>
+
+<p style="color: red;"><%= notice %></p>
+
+<%= form_with url: "/genie2", data: {turbo: false}, method: :post do |form| %>
+  <%= form.label :verse1, "Your first verse:" %>
+  <%= form.textarea :verse1, maxlength: 100, size: "20x1" %>
+  <%= form.submit "Save" %>
+<% end %>

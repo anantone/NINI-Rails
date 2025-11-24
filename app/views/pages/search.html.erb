@@ -1,0 +1,20 @@
+<h1>Gathering information</h1>
+
+<%= form_with url: "/search", data: {turbo: false}, method: :get do |form| %>
+  <%= form.label :query, "Please enter your search keywords:" %>
+  <%= form.search_field :query %>
+  <%= form.submit "Search" %>
+<% end %>
+<p></p>
+<p><%if @search_info%>
+<%= @search_info %>
+<%end%></p>
+
+
+<% if @results %>
+<% @results.each do |result|%>
+<h2><a href = "<%= result[1]%>"><%= result[0]%></a></h2>
+<p><%= result[2]%></p>
+<%end%>
+<%end%>
+ 

@@ -1,0 +1,16 @@
+<h1>Generative Natural Intelligence</h1>
+
+<h2>Step 2/3</h2>
+
+<p>Now, imagine yourself in this place, which you know so well. Look around, visualize all the details. Remember what makes this place special for you, specifically. Then, please describe a change: any type of change, anything that happens, or has happened, to this place, or at this place, to you, to someone else, to no one at all.</p>
+<p>This time, you have seven syllables! Examples of a seven-syllable description of a change are: 'Dark grey clouds fill up the sky', 'The waitress folds her apron', 'Overgrown weeds everywhere'.<//p>
+<p>Your turn!</p>
+
+<p style="color: red;"><%= notice %></p>
+
+
+<%= form_with url: "/genie3", data: {turbo: false}, method: :post do |form| %>
+  <%= form.label :verse2, "Your second verse:" %>
+  <%= form.textarea :verse2, maxlength: 100, size: "20x1" %>
+  <%= form.submit "Save" %>
+<% end %>

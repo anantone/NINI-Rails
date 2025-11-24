@@ -1,0 +1,15 @@
+<h1>Generative Natural Intelligence</h1>
+
+<h2>Step 3/3</h2>
+
+<p>Finally, having visualized this special place, and described a change that happens or happened in relation to it, imagine how someone might have felt, witnessing that change, while being in that place. Describe a feeling, a thought, a sensation, which come as a response to that change.</p>
+<p>You only have five syllables! Examples of a five-syllable description of a feeling, sensation, or thought, are: 'Suddenly I'm cold', 'Another cocktail?', 'How tired one gets'.</p>
+<p>Your turn !</p>
+
+<p style="color: red;"><%= notice %></p>
+
+<%= form_with url: "/genie4", data: {turbo: false}, method: :post do |form| %>
+  <%= form.label :verse3, "Your third verse:" %>
+  <%= form.textarea :verse3, maxlength: 100, size: "20x1" %>
+  <%= form.submit "Save" %>
+<% end %>

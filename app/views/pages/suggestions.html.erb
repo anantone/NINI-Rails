@@ -1,0 +1,11 @@
+<h1>Suggesting a new feature</h1>
+
+<p>Thank you for your willingness to contribute a suggestion! Please enter it below. You have 500 characters and if you provide a valid email address, you will receive an update about your idea.</p>
+
+<%= form_with url: "/suggested", data: {turbo: false}, method: :post do |form| %>
+  <%= form.label :suggestion, "Your suggested feature:" %>
+  <%= form.textarea :suggestion, maxlength: 500, size: "70x4" %>
+  <%= form.label :author, "Your email (optional):" %>
+  <%= form.email_field :author %>
+  <%= form.submit "Submit" %>
+<% end %>
